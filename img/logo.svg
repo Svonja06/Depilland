@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48" role="img" aria-label="Depilland">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0A96D"/>
+      <stop offset="1" stop-color="#C8895A"/>
+    </linearGradient>
+  </defs>
+  <!-- sugar drop -->
+  <path d="M24 4 C24 4 38 20 38 30 a14 14 0 1 1 -28 0 C10 20 24 4 24 4 Z" fill="url(#g)"/>
+  <circle cx="19" cy="28" r="3.2" fill="#FBF6EF" opacity="0.85"/>
+  <text x="50" y="22" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#6B4226">Depilland</text>
+  <text x="51" y="38" font-family="Arial, sans-serif" font-size="7.5" letter-spacing="2.5" fill="#C8895A">DEPILACIJA ŠEĆERNOM PASTOM</text>
+</svg>

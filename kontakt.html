@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt — Depilland | Novi Sad</title>
+  <meta name="description" content="Kontaktirajte Depilland u Novom Sadu — Gajeva 14. Telefon 064 12 28 752. Radno vreme i mapa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="Depilland logo" />
+        <span>Depilland<small>šećerna pasta • Novi Sad</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Meni"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="galerija.html">Galerija</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li class="nav-cta"><a href="kontakt.html#zakazi" class="btn btn-primary">Zakaži termin</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:70px;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Kontakt</span>
+        <h2>Stigli ste do pravog mesta</h2>
+        <p>Zakažite termin pozivom ili popunite upit ispod. Radujemo se vašem dolasku u Gajevu 14.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <h2>Kontakt podaci</h2>
+          <ul class="info-list">
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><strong>Adresa</strong><a href="https://maps.google.com/?q=Gajeva+14,+Novi+Sad" target="_blank" rel="noopener">Gajeva 14, 21000 Novi Sad</a></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg></span>
+              <div><strong>Telefon za zakazivanje</strong><a href="tel:0641228752">064 12 28 752</a></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+              <div>
+                <strong>Radno vreme</strong>
+                <div class="hours-box">
+                  <div><span>Ponedeljak – Petak</span><span>10:00 – 20:00</span></div>
+                  <div><span>Subota</span><span>10:00 – 15:00</span></div>
+                  <div><span>Nedelja</span><span>Ne radimo</span></div>
+                </div>
+                <p style="font-size:.8rem; color:var(--muted); margin-top:8px;">*Proverite tačno vreme pre dolaska — radno vreme se povremeno menja.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps?q=Gajeva%2014%2C%20Novi%20Sad&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa — Depilland, Gajeva 14, Novi Sad"></iframe>
+          </div>
+        </div>
+
+        <!-- Booking form -->
+        <div id="zakazi" class="reveal">
+          <div class="form-card">
+            <h3>Zakaži termin / Pošalji upit</h3>
+            <p class="sub">Popunite polja i mi ćemo vas kontaktirati za potvrdu termina.</p>
+            <form id="bookingForm" novalidate>
+              <div class="field">
+                <label for="name">Ime i prezime *</label>
+                <input type="text" id="name" name="name" required placeholder="Vaše ime" />
+              </div>
+              <div class="field">
+                <label for="phone">Telefon *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="06x xxx xxx" />
+              </div>
+              <div class="field">
+                <label for="service">Željena usluga</label>
+                <select id="service" name="service">
+                  <option value="">Izaberite uslugu…</option>
+                  <option>Depilacija šećernom pastom — noge</option>
+                  <option>Depilacija šećernom pastom — ruke / pazuhi</option>
+                  <option>Bikini / brazilska depilacija</option>
+                  <option>Oblikovanje obrva koncem</option>
+                  <option>Japanska mikro pigmentacija obrva</option>
+                  <option>Farbanje obrva kanom</option>
+                  <option>Drugo / ne znam još</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Poruka (željeni dan/vreme)</label>
+                <textarea id="message" name="message" placeholder="Npr. sreda popodne, prvi put kod vas…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Pošalji upit</button>
+              <p class="form-note">Klikom se otvara vaš mejl klijent sa predmetom upita (ako imate podešen mejl). U suprotnom, pozovite nas direktno.</p>
+              <div id="formSuccess" class="form-success">✅ Hvala! Vaš upit je spreman za slanje — proverite mejl klijent ili nas pozovite.</div>
+            </form>
+          </div>
+
+          <!-- Future online payment placeholder -->
+          <div class="placeholder-block" style="margin-top:22px;">
+            <div class="ph-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+            <h3>Online uplata — uskoro</h3>
+            <p>Uplata i depozit se trenutno vrše u salonu (gotovina / kartica na licu mesta). Rezervisano mesto za online gateway (Stripe / PayPal / lokalni RSD) biće dodato kasnije.</p>
+            <p style="font-size:.82rem;">Developer nota: umetnite <code>&lt;div id="payment-widget"&gt;&lt;/div&gt;</code> i učitajte željeni payment SDK.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><img src="img/logo.svg" alt="Depilland" style="filter:brightness(0) invert(1);" /><span style="color:#fff;">Depilland<small style="color:#E0A96D;">šećerna pasta • Novi Sad</small></span></div>
+          <p>Prirodna depilacija šećernom pastom i oblikovanje obrva. Gajeva 14, Novi Sad.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/depillandepilacijasecerom/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5 0-4.74.07-.9.04-1.38.2-1.7.33-.43.16-.74.36-1.06.68-.32.32-.52.63-.68 1.06-.13.32-.29.8-.33 1.7C3.4 8.5 3.4 8.85 3.4 12s0 3.5.07 4.74c.04.9.2 1.38.33 1.7.16.43.36.74.68 1.06.32.32.63.52 1.06.68.32.13.8.29 1.7.33 1.24.07 1.59.07 4.74.07s3.5 0 4.74-.07c.9-.04 1.38-.2 1.7-.33.43-.16.74-.36 1.06-.68.32-.32.52-.63.68-1.06.13-.32.29-.8.33-1.7.07-1.24.07-1.59.07-4.74s0-3.5-.07-4.74c-.04-.9-.2-1.38-.33-1.7a2.85 2.85 0 0 0-.68-1.06 2.85 2.85 0 0 0-1.06-.68c-.32-.13-.8-.29-1.7-.33C15.5 4 15.15 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2zm5.1-.3a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg></a>
+            <a href="https://www.facebook.com/depilacijanovisaddepilland/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Navigacija</h4>
+          <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="o-nama.html">O nama</a></li>
+            <li><a href="usluge.html">Usluge</a></li>
+            <li><a href="galerija.html">Galerija</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="https://maps.google.com/?q=Gajeva+14,+Novi+Sad" target="_blank" rel="noopener">📍 Gajeva 14, Novi Sad</a></li>
+            <li><a href="tel:0641228752">📞 064 12 28 752</a></li>
+            <li><a href="https://www.instagram.com/depillandepilacijasecerom/" target="_blank" rel="noopener">💬 Instagram</a></li>
+            <li><a href="https://www.facebook.com/depilacijanovisaddepilland/" target="_blank" rel="noopener">💬 Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Depilland — Depilacija šećernom pastom, Novi Sad</span>
+        <span>Sva prava zadržana.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
